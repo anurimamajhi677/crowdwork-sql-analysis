@@ -6,6 +6,16 @@ By Anurima Majhi.
 
 > **About the data:** this is a **simulated** dataset (2,000 workers, 1,500 tasks, about 50,000 task assignments) made with [`data/generate_data.py`](data/generate_data.py). No real company data is used. Realistic patterns were built into the simulation on purpose, so the point of this project is the **SQL and the product thinking**, not the specific numbers.
 
+## Findings at a glance
+| Question | Key number | Product decision |
+|---|---|---|
+| Where do tasks drop off? | Only **61%** of assigned tasks end as accepted work | Track the full funnel, not just submissions |
+| Which task leaks most? | Speech on low-end phones completes **51%** vs **~79%** for the rest | Shorter clips + offline upload (A/B test) |
+| Are new workers rejected more? | First-week QA pass **65-72%** vs **82-88%** later | Better onboarding, not stricter QA |
+| Does a rejected first task cause churn? | Week-2 retention **63%** vs **74%** | Practice task + clear rejection reasons (pilot) |
+| What do workers earn per hour? | **INR 89-94** on low-end vs **INR 126-132** on mid-range phones | Account for the phone in pay or time estimates |
+| Is it the area or the phone? | **66%** vs **79%** completion in both rural and urban areas | Target low-end phones, not "rural users" |
+
 ## Tables
 | Table | What it holds |
 |---|---|
